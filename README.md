@@ -23,7 +23,7 @@ A Python script that batch‑processes product images: removes the background, r
 
 1. **Clone the repository** (or download the files):
    ```bash
-   git clone https://github.com/yourusername/product-image-processor.git
+   git clone https://github.com/SamirMarghadi/ProdPic-Pro.git
    cd product-image-processor
    ```
 
